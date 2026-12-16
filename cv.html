@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Faisal Abbas - Senior SEO & Digital Marketing Specialist CV</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --navy: #0f172a;
+      --emerald: #059669;
+      --emerald-bg: #ecfdf5;
+      --text: #1e293b;
+      --muted: #475569;
+      --border: #e2e8f0;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: #e2e8f0;
+      color: var(--text);
+      font-size: 9.6pt;
+      line-height: 1.42;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    /* Top Download Bar (Hidden in PDF) */
+    .toolbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: #0f172a;
+      color: #fff;
+      padding: 12px 20px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 14px;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.18);
+    }
+    .toolbar span { font-size: 13px; color: #cbd5e1; }
+    .btn-pdf {
+      background: #10b981;
+      color: #fff;
+      border: none;
+      padding: 9px 18px;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 13.5px;
+      cursor: pointer;
+    }
+    .btn-pdf:hover { background: #059669; }
+    .btn-back {
+      color: #cbd5e1;
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 600;
+      border: 1px solid rgba(255,255,255,0.25);
+      padding: 8px 14px;
+      border-radius: 8px;
+    }
+
+    /* A4 Sheet Container */
+    .cv-page {
+      width: 210mm;
+      min-height: 297mm;
+      margin: 20px auto;
+      background: #ffffff;
+      padding: 13mm 14mm;
+      box-shadow: 0 12px 35px rgba(15, 23, 42, 0.14);
+    }
+
+    /* Header */
+    .cv-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      border-bottom: 2.5px solid var(--navy);
+      padding-bottom: 11px;
+      margin-bottom: 11px;
+    }
+    .cv-name {
+      font-size: 21pt;
+      font-weight: 800;
+      color: var(--navy);
+      letter-spacing: 0.4px;
+      line-height: 1.1;
+    }
+    .cv-title {
+      font-size: 10.5pt;
+      font-weight: 700;
+      color: var(--emerald);
+      margin-top: 3px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+    .cv-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+      margin-top: 6px;
+    }
+    .tag {
+      background: var(--navy);
+      color: #fff;
+      font-size: 7.8pt;
+      font-weight: 600;
+      padding: 2.5px 7px;
+      border-radius: 4px;
+    }
+    .cv-contact {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px 14px;
+      margin-top: 8px;
+      font-size: 8.6pt;
+      color: var(--muted);
+    }
+    .cv-contact a {
+      color: var(--navy);
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .cv-photo {
+      width: 82px;
+      height: 102px;
+      border-radius: 8px;
+      overflow: hidden;
+      border: 2px solid var(--emerald);
+      flex-shrink: 0;
+      background: #f1f5f9;
+    }
+    .cv-photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top center;
+      display: block;
+    }
+
+    /* Section Headings */
+    .sec { margin-bottom: 10px; }
+    .sec-title {
+      font-size: 10.2pt;
+      font-weight: 800;
+      color: var(--navy);
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      border-bottom: 1.5px solid var(--border);
+      padding-bottom: 3px;
+      margin-bottom: 6px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .sec-title::before {
+      content: "";
+      width: 4px;
+      height: 12px;
+      background: var(--emerald);
+      border-radius: 2px;
+      display: inline-block;
+    }
+
+    .summary {
+      font-size: 9.2pt;
+      color: var(--text);
+      text-align: justify;
+    }
+
+    /* Core Expertise Grid */
+    .exp-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 6px 12px;
+    }
+    .skill-box {
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 6px 8px;
+      font-size: 8.5pt;
+    }
+    .skill-box strong {
+      color: var(--navy);
+      display: block;
+      font-size: 8.7pt;
+      margin-bottom: 1px;
+    }
+
+    /* Experience */
+    .job {
+      margin-bottom: 8px;
+      break-inside: avoid;
+    }
+    .job-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .job-role {
+      font-weight: 700;
+      font-size: 9.7pt;
+      color: var(--navy);
+    }
+    .job-role span { color: var(--emerald); }
+    .job-date {
+      font-size: 8.4pt;
+      font-weight: 700;
+      color: var(--muted);
+      background: var(--emerald-bg);
+      color: var(--emerald);
+      padding: 1px 7px;
+      border-radius: 4px;
+    }
+    ul {
+      padding-left: 15px;
+      margin-top: 3px;
+    }
+    li {
+      margin-bottom: 2px;
+      font-size: 8.9pt;
+    }
+
+    /* Case Studies Grid */
+    .cases-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 6px;
+      break-inside: avoid;
+    }
+    .case {
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--emerald);
+      border-radius: 5px;
+      padding: 5px 7px;
+      background: #f8fafc;
+      font-size: 8.2pt;
+    }
+    .case-name { font-weight: 700; color: var(--navy); font-size: 8.4pt; }
+    .case-stat { color: var(--emerald); font-weight: 700; }
+    .case-meta { color: var(--muted); font-size: 7.8pt; }
+
+    /* Two-Col Footer Blocks */
+    .bottom-grid {
+      display: grid;
+      grid-template-columns: 1.25fr 0.75fr;
+      gap: 12px;
+      break-inside: avoid;
+    }
+    .edu-box {
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 7px 9px;
+      font-size: 8.7pt;
+    }
+    .edu-box strong { color: var(--navy); display: block; }
+    .edu-sub { color: var(--emerald); font-weight: 600; font-size: 8.4pt; }
+
+    /* Print / PDF Exact Rules */
+    @page {
+      size: A4;
+      margin: 11mm 13mm;
+    }
+    @media print {
+      body { background: #fff; }
+      .toolbar { display: none !important; }
+      .cv-page {
+        width: 100%;
+        min-height: auto;
+        margin: 0;
+        padding: 0;
+        box-shadow: none;
+      }
+      a { color: var(--navy) !important; }
+    }
+    @media (max-width: 820px) {
+      .cv-page { width: 100%; padding: 16px; margin: 0; }
+      .cases-grid, .exp-grid, .bottom-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="toolbar">
+    <span>Tip: Save karte waqt <b>"Save as PDF"</b> aur <b>"Background graphics" ON</b> rakhein</span>
+    <button class="btn-pdf" onclick="window.print()">Download PDF</button>
+    <a class="btn-back" href="https://faisalseoexpert.github.io/">Back to Portfolio</a>
+  </div>
+
+  <div class="cv-page">
+
+    <!-- HEADER -->
+    <div class="cv-header">
+      <div>
+        <div class="cv-name">FAISAL ABBAS</div>
+        <div class="cv-title">Senior SEO &amp; Digital Marketing Specialist</div>
+        <div class="cv-tags">
+          <span class="tag">Technical SEO</span>
+          <span class="tag">On-Page &amp; Off-Page SEO</span>
+          <span class="tag">AEO &amp; GEO</span>
+          <span class="tag">LLM Optimization</span>
+          <span class="tag">Local SEO</span>
+        </div>
+        <div class="cv-contact">
+          <span><b>Email:</b> <a href="mailto:digitalmarketing3850@gmail.com">digitalmarketing3850@gmail.com</a></span>
+          <span><b>Phone:</b> <a href="tel:+923454457461">+92-345-4457461</a></span>
+          <span><b>Portfolio:</b> <a href="https://faisalseoexpert.github.io/" target="_blank">faisalseoexpert.github.io</a></span>
+          <span><b>LinkedIn:</b> <a href="https://www.linkedin.com/in/faisal-abbas-seo-executive-50563a196/" target="_blank">linkedin.com/in/faisal-abbas-seo-executive-50563a196</a></span>
+        </div>
+      </div>
+      <div class="cv-photo">
+        <img src="faisal.jpg.jpg" alt="Faisal Abbas" onerror="this.parentElement.style.display='none';" />
+      </div>
+    </div>
+
+    <!-- SUMMARY -->
+    <div class="sec">
+      <div class="sec-title">Professional Summary</div>
+      <p class="summary">
+        Results-driven Senior SEO &amp; Digital Marketing Specialist with <strong>9+ years of hands-on experience</strong> in search engine optimization, technical SEO, authority link building, content optimization, AEO, GEO, and LLM-focused search strategies. Started in 2017 with digital marketing and blogger outreach and progressed into end-to-end SEO strategy and execution across international client projects. Experienced in managing <strong>200+ company clients</strong>, negotiating <strong>15,000+ outreach placements</strong>, and executing technical, on-page, off-page, local, and authority-building campaigns to grow organic visibility and qualified traffic.
+      </p>
+    </div>
+
+    <!-- CORE EXPERTISE -->
+    <div class="sec">
+      <div class="sec-title">Core Expertise</div>
+      <div class="exp-grid">
+        <div class="skill-box">
+          <strong>SEO &amp; Technical Optimization</strong>
+          Technical SEO, On-Page SEO, Off-Page SEO, Local SEO, International SEO, SEO Audits, Keyword Research, Competitor Analysis, Internal Linking, Site Architecture.
+        </div>
+        <div class="skill-box">
+          <strong>Modern Search (AI &amp; Entities)</strong>
+          AEO (Answer Engine Optimization), GEO (Generative Engine Optimization), LLM Optimization, AI Search Visibility, Entity &amp; Semantic SEO, E-E-A-T, Schema Markup.
+        </div>
+        <div class="skill-box">
+          <strong>Off-Page, Outreach &amp; Digital PR</strong>
+          Guest Posts, Blogger Outreach, Link Insertions, Digital PR, Press Releases, Infographics, Article Submissions, Authority Link Building.
+        </div>
+        <div class="skill-box">
+          <strong>Digital Marketing &amp; Growth</strong>
+          Email Marketing, Social Media Marketing, Content Marketing, YouTube Marketing Support, Publisher Relations, Campaign Management.
+        </div>
+      </div>
+    </div>
+
+    <!-- EXPERIENCE -->
+    <div class="sec">
+      <div class="sec-title">Professional Experience</div>
+
+      <div class="job">
+        <div class="job-head">
+          <div class="job-role">Senior SEO &amp; Digital Marketing Specialist <span>| All Star Technologies</span></div>
+          <div class="job-date">May 2024 – Present</div>
+        </div>
+        <ul>
+          <li>Develop and execute complete SEO strategies aligned with business objectives, search intent, competition, and website performance.</li>
+          <li>Implement AEO, GEO, and LLM-focused optimization strategies for modern search and AI-driven visibility.</li>
+          <li>Conduct technical SEO audits covering crawling, indexing, site architecture, canonicalization, redirects, structured data, internal linking, and Core Web Vitals.</li>
+          <li>Perform keyword, search-intent, competitor, and content-gap analysis; manage strategic link-building, publisher outreach, Local SEO, and Google Business Profile.</li>
+          <li>Support social media and YouTube marketing initiatives and analyze performance using leading SEO and analytics platforms.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div class="job-head">
+          <div class="job-role">SEO &amp; Digital Marketing Specialist <span>| Rozi Academy, Islamabad</span></div>
+          <div class="job-date">March 2023 – April 2024</div>
+        </div>
+        <ul>
+          <li>Managed technical, on-page, off-page, local SEO, email marketing, and social media campaigns for multiple clients.</li>
+          <li>Conducted SEO audits and implemented website optimization recommendations, Core Web Vitals, schema markup, and structured data strategies.</li>
+          <li>Managed guest post outreach, keyword research, competitor analysis, content optimization, and link-building campaigns.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div class="job-head">
+          <div class="job-role">SEO &amp; Digital Marketing Specialist <span>| Trifit Solutions</span></div>
+          <div class="job-date">January 2021 – February 2023</div>
+        </div>
+        <ul>
+          <li>Executed guest posting, publisher outreach, complete off-page SEO, and on-page optimization for client websites.</li>
+          <li>Conducted keyword research and competitor analysis while supporting email marketing and social media campaigns.</li>
+          <li>Built long-term publisher relationships and executed niche-specific link-building campaigns aligned with client goals.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div class="job-head">
+          <div class="job-role">SEO &amp; Digital Marketing Executive <span>| Globex IT Solution, Lahore</span></div>
+          <div class="job-date">2017 – 2020</div>
+        </div>
+        <ul>
+          <li><strong>2017 | Blogger Outreach:</strong> Managed publisher negotiations and completed <strong>15,000+ outreach placements</strong> meeting client quality and niche requirements.</li>
+          <li><strong>2018–2019 | Off-Page SEO:</strong> Scaled off-page SEO strategy and execution across <strong>200+ company clients</strong> (Guest Posts, Directories, Forums, Infographics, Press Releases).</li>
+          <li><strong>2019–2020 | On-Page SEO:</strong> Executed keyword optimization, metadata, headings, content optimization, internal linking, URL structure, and on-page audits.</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- CASE STUDIES -->
+    <div class="sec">
+      <div class="sec-title">Case Studies &amp; SEO Results</div>
+      <div class="cases-grid">
+        <div class="case">
+          <div class="case-name">fiorahotel.com (Active)</div>
+          <div class="case-stat">Traffic: 5K &rarr; 20K/mo</div>
+          <div class="case-meta">Ref. Domains: 277 | Backlinks: 630</div>
+        </div>
+        <div class="case">
+          <div class="case-name">Lake County Physical Therapy (Active)</div>
+          <div class="case-stat">Traffic: 1.5K &rarr; 3K/mo</div>
+          <div class="case-meta">Local &amp; Healthcare SEO</div>
+        </div>
+        <div class="case">
+          <div class="case-name">starbillingsolutions.com (Active)</div>
+          <div class="case-stat">Healthcare &amp; Technical SEO</div>
+          <div class="case-meta">Local SEO &amp; Content Building</div>
+        </div>
+        <div class="case">
+          <div class="case-name">paperperk.com (Archived)</div>
+          <div class="case-stat">Traffic: New &rarr; 14K/mo</div>
+          <div class="case-meta">Ref. Domains: 627 | Backlinks: 1.2K</div>
+        </div>
+        <div class="case">
+          <div class="case-name">perfectessaywriting.com (Archived)</div>
+          <div class="case-stat">Traffic: 160 &rarr; 9.8K/mo</div>
+          <div class="case-meta">Ref. Domains: 2.4K | Backlinks: 49K</div>
+        </div>
+        <div class="case">
+          <div class="case-name">cheapassignmentservice.com (Archived)</div>
+          <div class="case-stat">Traffic: 16 &rarr; 1K/mo</div>
+          <div class="case-meta">Ref. Domains: 341 | Backlinks: 930</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- TOOLS, EDUCATION & STRENGTHS -->
+    <div class="bottom-grid">
+      <div class="sec" style="margin-bottom:0;">
+        <div class="sec-title">Tools &amp; Key Strengths</div>
+        <div class="skill-box" style="margin-bottom:6px;">
+          <strong>Google &amp; SEO Tools:</strong>
+          Google Search Console, GA4, Keyword Planner, Google Business Profile, Ahrefs, Semrush, Screaming Frog, Sitebulb, Surfer SEO, Moz Pro, Majestic, MS Office (Advanced).
+        </div>
+        <ul>
+          <li>End-to-end SEO management from technical audit to monitoring &amp; growth.</li>
+          <li>Semantic SEO, E-E-A-T, AEO, GEO &amp; LLM-ready optimization strategies.</li>
+          <li>Custom publisher outreach &amp; industry-specific SEO roadmaps.</li>
+        </ul>
+      </div>
+
+      <div class="sec" style="margin-bottom:0;">
+        <div class="sec-title">Education</div>
+        <div class="edu-box">
+          <strong>Bachelor of Science (BSc) in Computer Science</strong>
+          <div class="edu-sub">Virtual University of Pakistan</div>
+          <div>Completed: 2018 &bull; CGPA: 3.5</div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</body>
+</html>
