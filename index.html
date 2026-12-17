@@ -29,37 +29,64 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-
-  <!-- Structured Data (JSON-LD Schema for Google Search) -->
+<!-- Structured Data (JSON-LD Schema for Google & AI Search) -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Faisal Abbas",
-    "jobTitle": "Senior SEO & Digital Marketing Specialist",
-    "email": "mailto:digitalmarketing3850@gmail.com",
-    "telephone": "+92-345-4457461",
-    "sameAs": [
-      "https://www.linkedin.com/in/faisal-abbas-seo-executive-50563a196/",
-    "https://github.com/faisalseoexpert"
-    ],
-    "alumniOf": {
-      "@type": "CollegeOrUniversity",
-      "name": "Virtual University of Pakistan"
-    },
-    "knowsAbout": [
-      "Technical SEO",
-      "Answer Engine Optimization (AEO)",
-      "Generative Engine Optimization (GEO)",
-      "LLM Optimization",
-      "Local SEO",
-      "Link Building",
-      "Digital PR",
-      "Schema Markup"
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://faisalseoexpert.github.io/#website",
+        "url": "https://faisalseoexpert.github.io/",
+        "name": "Faisal Abbas | Senior SEO & Digital Marketing Specialist",
+        "publisher": { "@id": "https://faisalseoexpert.github.io/#person" }
+      },
+      {
+        "@type": "ProfilePage",
+        "@id": "https://faisalseoexpert.github.io/#profilepage",
+        "url": "https://faisalseoexpert.github.io/",
+        "name": "Faisal Abbas SEO Portfolio",
+        "mainEntity": { "@id": "https://faisalseoexpert.github.io/#person" }
+      },
+      {
+        "@type": "Person",
+        "@id": "https://faisalseoexpert.github.io/#person",
+        "name": "Faisal Abbas",
+        "url": "https://faisalseoexpert.github.io/",
+        "image": "https://faisalseoexpert.github.io/faisal-abbas-seo-specialist.jpg",
+        "jobTitle": "Senior SEO & Digital Marketing Specialist",
+        "worksFor": {
+          "@type": "Organization",
+          "name": "All Star Technologies"
+        },
+        "email": "mailto:digitalmarketing3850@gmail.com",
+        "telephone": "+92-345-4457461",
+        "address": {
+          "@type": "PostalAddress",
+          "addressCountry": "PK"
+        },
+        "sameAs": [
+          "https://www.linkedin.com/in/faisal-abbas-seo-executive-50563a196/",
+          "https://github.com/faisalseoexpert"
+        ],
+        "alumniOf": {
+          "@type": "CollegeOrUniversity",
+          "name": "Virtual University of Pakistan"
+        },
+        "knowsAbout": [
+          "Technical SEO",
+          "Answer Engine Optimization (AEO)",
+          "Generative Engine Optimization (GEO)",
+          "LLM Optimization",
+          "Local SEO",
+          "Link Building",
+          "Digital PR",
+          "Schema Markup"
+        ]
+      }
     ]
   }
   </script>
-
   <style>
     :root {
       --bg: #f8fafc;
