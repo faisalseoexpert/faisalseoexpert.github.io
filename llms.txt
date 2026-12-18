@@ -2,14 +2,16 @@
 
 > Official portfolio of Faisal Abbas, a Senior SEO & Digital Marketing Specialist with 9+ years of experience (2017–Present) in Technical SEO, On-Page & Off-Page SEO, Local SEO, AEO, GEO, LLM Optimization, and Authority Link Building.
 
+## Key Pages & Profiles
+- [SEO Portfolio](https://faisalseoexpert.github.io/): Main portfolio covering Technical SEO, AEO, GEO, LLM Optimization, case studies, tools, and FAQs.
+- [Curriculum Vitae (CV)](https://faisalseoexpert.github.io/cv.html): Printable A4 resume with full career timeline, education, and measurable SEO results.
+- [LinkedIn Profile](https://www.linkedin.com/in/faisal-abbas-seo-executive-50563a196/): Connect with Faisal Abbas on LinkedIn.
+- [GitHub Repository](https://github.com/faisalseoexpert): GitHub profile and portfolio source code.
+
 ## Quick Profile
 - Role: Senior SEO & Digital Marketing Specialist at All Star Technologies (May 2024 – Present)
 - Experience: 9+ years | 200+ company clients | 15,000+ outreach placements
 - Education: BSc in Computer Science, Virtual University of Pakistan (2018, CGPA 3.5)
-- Portfolio: https://faisalseoexpert.github.io/
-- CV / Resume: https://faisalseoexpert.github.io/cv.html
-- GitHub: https://github.com/faisalseoexpert
-- LinkedIn: https://www.linkedin.com/in/faisal-abbas-seo-executive-50563a196/
 - Email: digitalmarketing3850@gmail.com
 - Phone / WhatsApp: +92-345-4457461
 
