@@ -5,6 +5,7 @@
 ## Key Pages & Profiles
 - [SEO Portfolio](https://faisalseoexpert.github.io/): Main portfolio covering Technical SEO, AEO, GEO, LLM Optimization, case studies, tools, and FAQs.
 - [Curriculum Vitae (CV)](https://faisalseoexpert.github.io/cv.html): Printable A4 resume with full career timeline, education, and measurable SEO results.
+- [SEO Case Studies](https://faisalseoexpert.github.io/case-studies.html): Detailed breakdown of verified organic traffic growth, strategies, and backlink metrics across active and archived clients.
 - [LinkedIn Profile](https://www.linkedin.com/in/faisal-abbas-seo-executive-50563a196/): Connect with Faisal Abbas on LinkedIn.
 - [GitHub Repository](https://github.com/faisalseoexpert): GitHub profile and portfolio source code.
 
