@@ -1137,31 +1137,33 @@
     ]
   }
   </script>
-  <section id="contact">
+ <section id="contact">
     <div class="container">
       <div class="cta-box">
         <h2>Ready to Scale Your Organic &amp; AI Search Visibility?</h2>
         <p>Request a Free Technical SEO / AEO Audit or discuss your project directly below.</p>
 
-        <form action="https://formsubmit.co/digitalmarketing3850@gmail.com" method="POST" style="max-width:640px; margin:0 auto 28px; text-align:left; display:grid; gap:12px;">
-          <input type="hidden" name="_subject" value="New SEO Portfolio Inquiry — Faisal Abbas" />
-          <input type="hidden" name="_captcha" value="false" />
-          <input type="hidden" name="_next" value="https://faisalseoexpert.github.io/#contact" />
+        <form id="contactForm" action="https://api.web3forms.com/submit" method="POST" style="max-width:640px; margin:0 auto 28px; text-align:left; display:grid; gap:12px;">
+          <input type="hidden" name="access_key" value="6c53c155-7e60-42e8-afd0-70161dcbc73d" />
+          <input type="hidden" name="subject" value="New SEO Portfolio Inquiry — Faisal Abbas" />
+          <input type="hidden" name="from_name" value="Faisal Abbas SEO Portfolio" />
+          <input type="checkbox" name="botcheck" style="display:none;" />
 
-          <div style="display:grid; grid-template-columns:1fr 1fr; gap:12px;">
+          <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(220px, 1fr)); gap:12px;">
             <input type="text" name="name" placeholder="Your Name *" required aria-label="Your Name"
-              style="width:100%; padding:12px 14px; border-radius:10px; border:1px solid rgba(255,255,255,0.22); background:rgba(255,255,255,0.08); color:#fff; font-family:inherit; font-size:0.93rem;" />
+              style="width:100%; padding:12px 14px; border-radius:10px; border:1px solid rgba(255,255,255,0.28); background:rgba(255,255,255,0.1); color:#fff; font-family:inherit; font-size:0.93rem;" />
             <input type="email" name="email" placeholder="Your Email *" required aria-label="Your Email"
-              style="width:100%; padding:12px 14px; border-radius:10px; border:1px solid rgba(255,255,255,0.22); background:rgba(255,255,255,0.08); color:#fff; font-family:inherit; font-size:0.93rem;" />
+              style="width:100%; padding:12px 14px; border-radius:10px; border:1px solid rgba(255,255,255,0.28); background:rgba(255,255,255,0.1); color:#fff; font-family:inherit; font-size:0.93rem;" />
           </div>
 
           <input type="url" name="website" placeholder="Your Website URL (e.g. https://example.com)" aria-label="Website URL"
-            style="width:100%; padding:12px 14px; border-radius:10px; border:1px solid rgba(255,255,255,0.22); background:rgba(255,255,255,0.08); color:#fff; font-family:inherit; font-size:0.93rem;" />
+            style="width:100%; padding:12px 14px; border-radius:10px; border:1px solid rgba(255,255,255,0.28); background:rgba(255,255,255,0.1); color:#fff; font-family:inherit; font-size:0.93rem;" />
 
           <textarea name="message" rows="3" placeholder="Tell me about your SEO goals (Technical Audit, Local SEO, AEO/GEO, Link Building)..." required aria-label="Project Details"
-            style="width:100%; padding:12px 14px; border-radius:10px; border:1px solid rgba(255,255,255,0.22); background:rgba(255,255,255,0.08); color:#fff; font-family:inherit; font-size:0.93rem; resize:vertical;"></textarea>
+            style="width:100%; padding:12px 14px; border-radius:10px; border:1px solid rgba(255,255,255,0.28); background:rgba(255,255,255,0.1); color:#fff; font-family:inherit; font-size:0.93rem; resize:vertical;"></textarea>
 
-          <button type="submit" class="btn btn-primary" style="width:100%; padding:13px;">Send Inquiry / Request Free Audit</button>
+          <button type="submit" id="submitBtn" class="btn btn-primary" style="width:100%; padding:13px;">Send Inquiry / Request Free Audit</button>
+          <div id="formStatus" style="display:none; padding:12px 14px; border-radius:10px; font-weight:600; font-size:0.92rem; text-align:center;"></div>
         </form>
 
         <div class="contact-links">
@@ -1172,6 +1174,40 @@
         </div>
       </div>
     </div>
+    <script>
+      document.getElementById('contactForm').addEventListener('submit', async function(e) {
+        e.preventDefault();
+        const btn = document.getElementById('submitBtn');
+        const status = document.getElementById('formStatus');
+        btn.disabled = true;
+        btn.textContent = 'Sending...';
+        try {
+          const res = await fetch('https://api.web3forms.com/submit', {
+            method: 'POST',
+            body: new FormData(this)
+          });
+          const data = await res.json();
+          status.style.display = 'block';
+          if (data.success) {
+            status.style.background = 'rgba(16,185,129,0.22)';
+            status.style.color = '#6ee7b7';
+            status.textContent = 'Thank you! Your inquiry has been sent. Faisal will respond shortly.';
+            this.reset();
+          } else {
+            status.style.background = 'rgba(239,68,68,0.22)';
+            status.style.color = '#fecaca';
+            status.textContent = 'Something went wrong. Please email digitalmarketing3850@gmail.com directly.';
+          }
+        } catch (err) {
+          status.style.display = 'block';
+          status.style.background = 'rgba(239,68,68,0.22)';
+          status.style.color = '#fecaca';
+          status.textContent = 'Network error. Please use Email or WhatsApp below.';
+        }
+        btn.disabled = false;
+        btn.textContent = 'Send Inquiry / Request Free Audit';
+      });
+    </script>
   </section>
 </main>
   <footer>
